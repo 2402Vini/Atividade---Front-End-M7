@@ -1,0 +1,53 @@
+/* Estilo base do body: fonte e background */
+body {
+    font-family: Arial, sans-serif; /* fonte legível */
+    background-color: #f0f0f7; /* cor suave de fundo */
+    display: flex; /* flexbox para centralizar */
+    justify-content: center; /* centraliza horizontalmente */
+    padding-top: 60px; /* espaço superior */
+}
+
+/* cartão branco central */
+.container {
+    background: white; /* fundo do card */
+    padding: 20px 30px; /* espaçamento interno */
+    border-radius: 12px; /* cantos arredondados */
+    width: 320px; /* largura fixa para consistência visual */
+    box-shadow: 0 0 12px rgba(0,0,0,0.15); /* sombra sutil */
+    text-align: center; /* centraliza texto dentro do card */
+}
+
+/* estilo do input para ficar agradável */
+input {
+    width: 100%; /* ocupa toda largura do container */
+    padding: 10px; /* espaço interno para clicar e digitar confortável */
+    font-size: 16px; /* tamanho da fonte */
+    margin: 12px 0; /* espaço acima e abaixo */
+    border-radius: 6px; /* cantos levemente arredondados */
+    border: 1px solid #aaa; /* borda padrão */
+}
+
+/* botão estilo principal */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0077ff; /* azul chamativo */
+    border: none; /* sem borda extra */
+    border-radius: 6px;
+    color: white; /* texto em branco */
+    font-size: 16px;
+    cursor: pointer; /* cursor de mão para indicar clicável */
+    margin-bottom: 15px;
+}
+
+/* hover para feedback visual */
+button:hover {
+    background: #005fcc; /* escurece quando o ponteiro passa por cima */
+}
+
+/* área de resultado */
+#resultado {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}

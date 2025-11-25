@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- Declara o tipo do documento como HTML5 -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"> <!-- Define codificação para evitar problemas com acentos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsivo em mobile -->
+    <title>Parquímetro POO</title> <!-- Título da aba do navegador -->
+    <!-- Link para o arquivo de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Container central da aplicação -->
+    <div class="container">
+        <h1>Parquímetro 🅿️</h1>
+
+        <!-- Label associado ao input (acessibilidade) -->
+        <label for="valor">Digite o valor (R$):</label>
+
+        <!--
+            input:
+            - type="number" para permitir apenas números
+            - step="0.01" para aceitar centavos
+            - id para ser selecionado pelo JavaScript
+        -->
+        <input type="number" id="valor" step="0.01" placeholder="Ex: 3.50">
+
+        <!-- Botão aciona a função calcular() definida em scripts.js -->
+        <button onclick="calcular()">Calcular</button>
+
+        <!-- Aqui exibimos o resultado via DOM -->
+        <div id="resultado"></div>
+    </div>
+
+    <!-- Inclusão do script JS (colocado no fim para o HTML ser carregado antes) -->
+    <script src="scripts.js"></script>
+</body>
+</html>
